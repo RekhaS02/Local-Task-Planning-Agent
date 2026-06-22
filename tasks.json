@@ -1,0 +1,58 @@
+[
+  {
+    "id": "bbbfa4fe",
+    "title": "Research and define the problem for my time series project",
+    "priority": "medium",
+    "due_date": null,
+    "status": "pending"
+  },
+  {
+    "id": "29a704e6",
+    "title": "Gather relevant data sources for my time series project",
+    "priority": "high",
+    "due_date": null,
+    "status": "pending"
+  },
+  {
+    "id": "c31817ab",
+    "title": "Preprocess and clean the gathered data for my time series project",
+    "priority": "medium",
+    "due_date": "2026-07-15",
+    "status": "pending"
+  },
+  {
+    "id": "2595efc1",
+    "title": "Create a visualization of the cleaned time series data",
+    "priority": "high",
+    "due_date": "2026-07-31",
+    "status": "pending"
+  },
+  {
+    "id": "b92ca1de",
+    "title": "Explore and choose best visualizations for my time series data",
+    "priority": "high",
+    "due_date": null,
+    "status": "pending"
+  },
+  {
+    "id": "95a456fc",
+    "title": "Research different platforms for my portfolio",
+    "priority": "medium",
+    "due_date": null,
+    "status": "pending"
+  },
+  {
+    "id": "5b5a8e87",
+    "title": "Create an outline of what I want to include in my portfolio",
+    "priority": "medium",
+    "due_date": null,
+    "status": "pending"
+  },
+  {
+    "id": "0ff5fb48",
+    "title": "Choose a platform and start building the portfolio",
+    "priority": "high",
+    "due_date": "2026-07-15",
+    "status": "pending"
+  }
+]
